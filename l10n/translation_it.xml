@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<text name="lyb_section_title" text="Allevamento Potenziato"/>
+
+		<text name="lyb_egg_short" text="Moltiplicatore uova"/>
+		<text name="lyb_egg_long" text="Moltiplica quante uova producono le tue galline ogni ora di gioco."/>
+
+		<text name="lyb_wool_short" text="Moltiplicatore lana"/>
+		<text name="lyb_wool_long" text="Moltiplica quanta lana producono le tue pecore ogni ora di gioco."/>
+
+		<text name="lyb_milk_short" text="Moltiplicatore latte"/>
+		<text name="lyb_milk_long" text="Moltiplica quanto latte producono le tue mucche e capre ogni ora di gioco."/>
+
+		<text name="lyb_manure_short" text="Moltiplicatore letame"/>
+		<text name="lyb_manure_long" text="Moltiplica quanto letame producono i tuoi animali ogni ora di gioco."/>
+
+		<text name="lyb_slurry_short" text="Moltiplicatore liquame"/>
+		<text name="lyb_slurry_long" text="Moltiplica quanto liquame producono i tuoi animali ogni ora di gioco."/>
+
+		<text name="lyb_restart_note" text="Riavvia il salvataggio per applicare le modifiche fatte qui."/>
+	</texts>
+</l10n>

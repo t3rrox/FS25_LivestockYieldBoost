@@ -1,0 +1,38 @@
+Copyright (c) 2026 t3rrox96
+All rights reserved.
+
+This repository contains the source code and assets of the Farming Simulator 25
+mod "Livestock Yield Boost" ("the Mod"), created entirely by t3rrox96.
+
+1. Ownership
+   The author (t3rrox96) is the sole owner and copyright holder of the Mod's
+   source code, textures, icons and text content, except for:
+     - Assets and API references belonging to GIANTS Software GmbH (Farming
+       Simulator, the GIANTS Engine, the GIANTS SDK and its official Icon
+       Library), used here strictly as permitted under the GIANTS Software
+       ModHub Terms of Use (https://www.farming-simulator.com/termsModHub.php).
+
+2. Permitted use
+   - Anyone may download and use the compiled Mod (the .zip release) free of
+     charge, for personal, non-commercial use in Farming Simulator 25, in
+     accordance with the GIANTS Software ModHub Terms of Use.
+   - Redistribution of the compiled Mod is only permitted if it links back to
+     the original ModHub / GitHub page and is offered free of charge, with no
+     monetization, paywalls or mandatory advertising, as required by the
+     GIANTS ModHub Terms of Use.
+
+3. Restrictions
+   - Copying, modifying, decompiling, reverse-engineering or redistributing
+     the source code of this Mod, in whole or in part, for use in another mod
+     or project, is NOT permitted without the prior written consent of the
+     author.
+   - Selling the Mod, or any derivative of it, is strictly prohibited.
+   - Claiming authorship of this Mod, in whole or in part, is strictly
+     prohibited.
+
+4. No warranty
+   The Mod is provided "as is", without warranty of any kind, express or
+   implied. The author is not liable for any damage or loss resulting from
+   the use of this Mod.
+
+For permissions beyond the scope of this license, contact the author.

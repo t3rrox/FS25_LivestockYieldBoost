@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<text name="lyb_section_title" text="Viehertrag-Steigerung"/>
+
+		<text name="lyb_egg_short" text="Eier-Multiplikator"/>
+		<text name="lyb_egg_long" text="Multipliziert, wie viele Eier deine Hühner pro Spielstunde produzieren."/>
+
+		<text name="lyb_wool_short" text="Woll-Multiplikator"/>
+		<text name="lyb_wool_long" text="Multipliziert, wie viel Wolle deine Schafe pro Spielstunde produzieren."/>
+
+		<text name="lyb_milk_short" text="Milch-Multiplikator"/>
+		<text name="lyb_milk_long" text="Multipliziert, wie viel Milch deine Kühe und Ziegen pro Spielstunde produzieren."/>
+
+		<text name="lyb_manure_short" text="Mist-Multiplikator"/>
+		<text name="lyb_manure_long" text="Multipliziert, wie viel Mist deine Tiere pro Spielstunde produzieren."/>
+
+		<text name="lyb_slurry_short" text="Gülle-Multiplikator"/>
+		<text name="lyb_slurry_long" text="Multipliziert, wie viel Gülle deine Tiere pro Spielstunde produzieren."/>
+
+		<text name="lyb_restart_note" text="Starte deinen Spielstand neu, um die hier vorgenommenen Änderungen zu übernehmen."/>
+	</texts>
+</l10n>

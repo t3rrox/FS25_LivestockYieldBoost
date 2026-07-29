@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<text name="lyb_section_title" text="Livestock Yield Boost"/>
+
+		<text name="lyb_egg_short" text="Egg multiplier"/>
+		<text name="lyb_egg_long" text="Multiplies how many eggs your chickens produce each game hour."/>
+
+		<text name="lyb_wool_short" text="Wool multiplier"/>
+		<text name="lyb_wool_long" text="Multiplies how much wool your sheep produce each game hour."/>
+
+		<text name="lyb_milk_short" text="Milk multiplier"/>
+		<text name="lyb_milk_long" text="Multiplies how much milk your cows and goats produce each game hour."/>
+
+		<text name="lyb_manure_short" text="Manure multiplier"/>
+		<text name="lyb_manure_long" text="Multiplies how much manure your animals produce each game hour."/>
+
+		<text name="lyb_slurry_short" text="Slurry multiplier"/>
+		<text name="lyb_slurry_long" text="Multiplies how much slurry your animals produce each game hour."/>
+
+		<text name="lyb_restart_note" text="Restart your savegame to apply changes made here."/>
+	</texts>
+</l10n>

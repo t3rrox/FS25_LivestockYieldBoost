@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<text name="lyb_section_title" text="Rendement du bétail amélioré"/>
+
+		<text name="lyb_egg_short" text="Multiplicateur d'œufs"/>
+		<text name="lyb_egg_long" text="Multiplie le nombre d'œufs produits par vos poules chaque heure de jeu."/>
+
+		<text name="lyb_wool_short" text="Multiplicateur de laine"/>
+		<text name="lyb_wool_long" text="Multiplie la quantité de laine produite par vos moutons chaque heure de jeu."/>
+
+		<text name="lyb_milk_short" text="Multiplicateur de lait"/>
+		<text name="lyb_milk_long" text="Multiplie la quantité de lait produite par vos vaches et chèvres chaque heure de jeu."/>
+
+		<text name="lyb_manure_short" text="Multiplicateur de fumier"/>
+		<text name="lyb_manure_long" text="Multiplie la quantité de fumier produite par vos animaux chaque heure de jeu."/>
+
+		<text name="lyb_slurry_short" text="Multiplicateur de lisier"/>
+		<text name="lyb_slurry_long" text="Multiplie la quantité de lisier produite par vos animaux chaque heure de jeu."/>
+
+		<text name="lyb_restart_note" text="Redémarrez votre partie sauvegardée pour appliquer les modifications effectuées ici."/>
+	</texts>
+</l10n>

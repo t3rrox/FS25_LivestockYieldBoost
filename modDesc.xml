@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="111">
+	<author>t3rrox96</author>
+	<version>1.0.0.0</version>
+	<title>
+		<en>Livestock Yield Boost</en>
+		<it>Allevamento Potenziato</it>
+		<fr>Rendement Du Bétail Amélioré</fr>
+		<de>Viehertrag-Steigerung</de>
+	</title>
+	<description>
+<en>
+<![CDATA[
+Livestock Yield Boost lets you multiply how much your animals produce every game hour: eggs, wool, milk, manure and slurry each have their own independent multiplier, from x1 to x100.
+
+Adjust the multipliers from the general settings menu.
+
+Works in singleplayer and, if you are hosting the game, in multiplayer too: connected players don't need to do anything, the boosted production is calculated by the host and applies to everyone.
+
+© 2026 t3rrox96. All rights reserved.
+]]>
+</en>
+<it>
+<![CDATA[
+Allevamento Potenziato ti permette di moltiplicare quanto producono i tuoi animali ogni ora di gioco: uova, lana, latte, letame e liquame hanno ciascuno il proprio moltiplicatore indipendente, da x1 a x100.
+
+Regola i moltiplicatori dal menù impostazioni generali.
+
+Funziona in singleplayer e, se ospiti tu la partita, anche in multiplayer: chi si collega come client non deve fare nulla, la produzione aumentata viene calcolata dall'host e vale per tutti.
+
+© 2026 t3rrox96. Tutti i diritti riservati.
+]]>
+</it>
+<fr>
+<![CDATA[
+Rendement Du Bétail Amélioré vous permet de multiplier la production de vos animaux chaque heure de jeu : œufs, laine, lait, fumier et lisier ont chacun leur propre multiplicateur indépendant, de x1 à x100.
+
+Réglez les multiplicateurs depuis le menu des paramètres généraux.
+
+Fonctionne en solo et, si vous hébergez la partie, également en multijoueur : les joueurs connectés n'ont rien à faire, la production augmentée est calculée par l'hôte et s'applique à tous.
+
+© 2026 t3rrox96. Tous droits réservés.
+]]>
+</fr>
+<de>
+<![CDATA[
+Mit Viehertrag-Steigerung kannst du festlegen, wie viel mehr deine Tiere pro Spielstunde produzieren: Eier, Wolle, Milch, Mist und Gülle haben jeweils einen eigenen, unabhängigen Multiplikator, von x1 bis x100.
+
+Stelle die Multiplikatoren im allgemeinen Einstellungsmenü ein.
+
+Funktioniert im Einzelspieler und, wenn du das Spiel hostest, auch im Mehrspielermodus: verbundene Spieler müssen nichts weiter tun, die gesteigerte Produktion wird vom Host berechnet und gilt für alle.
+
+© 2026 t3rrox96. Alle Rechte vorbehalten.
+]]>
+</de>
+	</description>
+
+	<iconFilename>icon_LivestockYieldBoost.dds</iconFilename>
+
+	<multiplayer supported="true"/>
+
+	<l10n filenamePrefix="l10n/translation"/>
+
+	<extraSourceFiles>
+		<sourceFile filename="scripts/LivestockYieldBoost.lua" />
+		<sourceFile filename="gui/LivestockYieldBoostUI.lua" />
+	</extraSourceFiles>
+</modDesc>
